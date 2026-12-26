@@ -9,7 +9,7 @@ cask "glidedock" do
 
   livecheck do
     url "https://glidedock.app/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
