@@ -1,6 +1,6 @@
 cask "glidedock" do
-  version "6.17.8"
-  sha256 "1dadde40bd6a3fe7742a9c11a103e0ae8d2c7a8394e6e6bd38baa87995d804f7"
+  version "6.17.9"
+  sha256 "ea9198f144b4e2c838bc13d40a09d884c32cd42d4b8ea9b67607fb21e07b3e96"
 
   url "https://glidedock.app/updates/GlideDock-#{version}.zip"
   name "GlideDock"
