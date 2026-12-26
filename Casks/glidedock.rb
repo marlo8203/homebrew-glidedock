@@ -4,7 +4,7 @@ cask "glidedock" do
 
   url "https://glidedock.app/updates/GlideDock-#{version}.zip"
   name "GlideDock"
-  desc "Windows 11 style window management for the Mac"
+  desc "Windows 11 style window snapping, Alt+Tab and Dock previews"
   homepage "https://glidedock.app/"
 
   livecheck do
@@ -14,7 +14,7 @@ cask "glidedock" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "GlideDock.app"
 
