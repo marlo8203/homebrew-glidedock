@@ -1,6 +1,6 @@
 cask "glidedock" do
-  version "6.19.1"
-  sha256 "818b081ff59cf0cdb2968a062c71292bff1bbf57be7a55d396e08823a9959b38"
+  version "6.20.1"
+  sha256 "d1d2239c97a0f55cbb1ca333230eaf5ffe676eb1f83d47e3af443129f4e0958b"
 
   url "https://glidedock.app/updates/GlideDock-#{version}.zip"
   name "GlideDock"
@@ -13,7 +13,6 @@ cask "glidedock" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "GlideDock.app"
@@ -26,10 +25,4 @@ cask "glidedock" do
     "~/Library/Logs/GlideDock",
     "~/Library/Preferences/app.glidedock.GlideDock.plist",
   ]
-
-  caveats <<~EOS
-    GlideDock is not notarized by Apple. On first launch macOS asks you to allow it once:
-      System Settings › Privacy & Security › Open Anyway
-    Updates install from inside the app (GlideDock › Settings › About).
-  EOS
 end
